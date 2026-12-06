@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ynoTV · Live TV</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/hls.js" defer></script>
+    <script src="/mpegts.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a href="/">yno<span>TV</span></a
+      ><span id="state">Connecting…</span
+      ><button id="settings" hidden>Sources</button>
+    </header>
+    <main>
+      <section class="player">
+        <video id="video" controls playsinline></video>
+        <h1 id="playing">Your live TV, everywhere at home.</h1>
+        <p id="player-status">Choose a channel from the guide.</p>
+      </section>
+      <section id="setup" hidden>
+        <h2>Connect your channels</h2>
+        <p>Add your provider playlist and XMLTV guide on this host PC.</p>
+        <form id="source-form">
+          <label
+            >M3U playlist URL<input
+              name="playlistUrl"
+              type="url"
+              required
+              placeholder="https://provider.example/playlist.m3u"
+              autocomplete="off" /></label
+          ><label
+            >XMLTV guide URL <small>Optional</small
+            ><input
+              name="guideUrl"
+              type="url"
+              placeholder="https://provider.example/guide.xml"
+              autocomplete="off" /></label
+          ><button type="submit">Save and load guide</button>
+          <p id="setup-message" role="status"></p>
+        </form>
+      </section>
+      <section class="guide">
+        <div class="guide-head">
+          <h2>On air</h2>
+          <input
+            id="search"
+            type="search"
+            placeholder="Search channels or programmes"
+            aria-label="Search channels"
+          /><select id="group" aria-label="Channel group">
+            <option value="">All groups</option></select
+          ><button id="refresh" hidden>Refresh guide</button>
+        </div>
+        <p id="notice" role="status"></p>
+        <div id="channels"></div>
+      </section>
+    </main>
+  </body>
+</html>

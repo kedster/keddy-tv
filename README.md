@@ -305,3 +305,8 @@ ynoTV builds on the following open source projects and services:
 ## License
 
 [GNU Affero General Public License v3.0](./LICENSE)
+
+
+## LAN guide and browser player
+
+The standalone [LAN service](packages/lan/README.md) hosts a guide and independent browser playback on your home network. Run it from packages/lan and configure your playlist on the host PC.

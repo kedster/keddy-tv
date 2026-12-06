@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #10151b;
+  color: #e6ecf1;
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+}
+header {
+  height: 78px;
+  border-bottom: 1px solid #2c3844;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 0 5vw;
+}
+header a {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: inherit;
+  text-decoration: none;
+}
+header a span {
+  color: #c8fa74;
+}
+header #state {
+  flex: 1;
+  font-size: 14px;
+  color: #a7b4c1;
+}
+main {
+  max-width: 1440px;
+  margin: auto;
+  padding: 32px 5vw;
+}
+button,
+input,
+select {
+  font: inherit;
+  border: 1px solid #435363;
+  border-radius: 7px;
+  padding: 10px 14px;
+  background: #1a2530;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:hover {
+  border-color: #c8fa74;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+input:focus,
+select:focus {
+  outline: 2px solid #c8fa74;
+}
+h1 {
+  font-size: 27px;
+  margin: 17px 0 4px;
+  letter-spacing: -0.5px;
+}
+h2 {
+  font-size: 22px;
+}
+p {
+  color: #a7b4c1;
+}
+video {
+  width: 100%;
+  max-height: 52vh;
+  background: #070b10;
+  border-radius: 10px;
+}
+.guide {
+  margin-top: 35px;
+}
+.guide-head {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.guide-head h2 {
+  margin-right: auto;
+}
+.guide-head input {
+  width: 280px;
+}
+#channels {
+  display: grid;
+  gap: 9px;
+}
+.channel {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) minmax(160px, 2fr) minmax(
+      130px,
+      1.4fr
+    );
+  gap: 20px;
+  text-align: left;
+  width: 100%;
+  padding: 18px 22px;
+  border-color: #2c3844;
+  background: #16202a;
+}
+.channel strong {
+  display: block;
+}
+.channel small {
+  display: block;
+  color: #9aabba;
+  font-size: 13px;
+}
+.channel .now {
+  color: #c8fa74;
+}
+.channel progress {
+  display: block;
+  width: 100%;
+  height: 3px;
+  margin-top: 10px;
+  accent-color: #c8fa74;
+}
+.next {
+  color: #a7b4c1;
+}
+.player p {
+  margin-top: 0;
+}
+#setup {
+  padding: 24px;
+  background: #19252d;
+  border: 1px solid #435363;
+  border-radius: 10px;
+  margin-top: 25px;
+}
+form {
+  max-width: 760px;
+}
+label {
+  display: block;
+  margin: 18px 0;
+}
+label input {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+}
+form button {
+  background: #c8fa74;
+  color: #132006;
+  font-weight: 650;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 650px) {
+  header {
+    gap: 12px;
+    padding: 0 20px;
+  }
+  main {
+    padding: 20px;
+  }
+  .guide-head input {
+    width: 100%;
+  }
+  .channel {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .next {
+    display: none;
+  }
+  .guide-head h2 {
+    width: 100%;
+    margin: 0;
+  }
+  .guide-head select {
+    flex: 1;
+  }
+  video {
+    max-height: 40vh;
+  }
+}
