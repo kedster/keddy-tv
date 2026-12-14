@@ -14,7 +14,7 @@
     "macOSPrivateApi": true,
     "windows": [
       {
-        "title": "ynoTV",
+        "title": "Keddy TV",
         "width": 1920,
         "height": 1080,
         "minWidth": 400,
